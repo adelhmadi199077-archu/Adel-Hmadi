@@ -1,1 +1,1 @@
-# Adel-Hmadi
+Please confirm you want Copilot to create repository "capafy-video-agent" in your personal account with public visibility and initialize it with a README, apply the "Python" .gitignore template, apply the "mit" license template.# Adel-Hmadi
